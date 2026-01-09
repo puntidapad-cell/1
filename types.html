@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ประเภทซอฟต์แวร์ - คอมพิวเตอร์ ม.3</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">💻 Computer Ed.</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">บทนำ</a></li>
+                <li><a href="types.html" class="active">ประเภทซอฟต์แวร์</a></li>
+                <li><a href="quiz.html">ทดสอบความรู้</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="container">
+        <h2>ประเภทของซอฟต์แวร์</h2>
+        <div class="software-types">
+            <div class="type-box system interactive" onclick="openModal('modal-system')">
+                <h3>🛠️ ซอฟต์แวร์ระบบ (System Software)</h3>
+                <p>คลิกเพื่อดูรายละเอียด</p>
+            </div>
+            <div class="type-box app interactive" onclick="openModal('modal-app')">
+                <h3>🎨 ซอฟต์แวร์ประยุกต์ (Application Software)</h3>
+                <p>คลิกเพื่อดูรายละเอียด</p>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 3rem;">
+            <a href="index.html" class="cta-button" style="background-color: var(--text-muted); box-shadow: none;">⬅️
+                กลับหน้าแรก</a>
+        </div>
+    </section>
+
+    <!-- Modals for Software Types -->
+    <div id="modal-overlay" class="modal-overlay" onclick="closeModal()"></div>
+
+    <div id="modal-system" class="modal">
+        <div class="modal-header">
+            <h3>🛠️ ซอฟต์แวร์ระบบ (System Software)</h3>
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+        </div>
+        <div class="modal-content">
+            <p>เป็นรากฐานที่ขาดไม่ได้ เปรียบเสมือน "ผู้จัดการ" ประจำเครื่องคอมพิวเตอร์:</p>
+            <hr style="border: 0; border-top: 1px solid #333; margin: 10px 0;">
+            <ul>
+                <li><b>OS (Operating System):</b> ระบบปฏิบัติการ ทำหน้าที่จัดการทรัพยากร (CPU, RAM)
+                    และเป็นตัวกลางฮาร์ดแวร์กับผู้ใช้
+                    <br><i>- PC:</i> Windows, macOS, Linux (Ubuntu)
+                    <br><i>- Mobile:</i> Android, iOS
+                </li>
+                <li><b>Utility Programs:</b> โปรแกรมอรรถประโยชน์ เช่น Antivirus (สแกนไวรัส), Disk Cleanup (ล้างไฟล์ขยะ),
+                    File Compressor (WinZip ย่อขนาดไฟล์)</li>
+                <li><b>Device Drivers:</b> "ล่าม" ที่ช่วยให้ OS คุยกับอุปกรณ์เสริมรู้เรื่อง เช่น ไดรเวอร์เครื่องพิมพ์,
+                    ไดรเวอร์การ์ดจอ</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="modal-app" class="modal">
+        <div class="modal-header">
+            <h3>🎨 ซอฟต์แวร์ประยุกต์ (Application Software)</h3>
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+        </div>
+        <div class="modal-content">
+            <p>โปรแกรมที่เราใช้ทำงานจริงๆ จังๆ หรือเพื่อความบันเทิง ("App" ที่เราคุ้นเคย):</p>
+            <hr style="border: 0; border-top: 1px solid #333; margin: 10px 0;">
+            <ul>
+                <li><b>ด้านเอกสาร (Office Suite):</b> Microsoft Word (พิมพ์งาน), Excel (คำนวณ), PowerPoint (นำเสนอ)</li>
+                <li><b>ด้านกราฟิก/มัลติมีเดีย:</b> Adobe Photoshop (แต่งรูป), Premiere Pro (ตัดต่อวิดีโอ), Canva
+                    (ออกแบบออนไลน์)</li>
+                <li><b>ด้านการสื่อสาร/โซเชียล:</b> Zoom, Discord, LINE, Facebook</li>
+                <li><b>ด้านความบันเทิง:</b> Netflix, Spotify, Steam (เกม)</li>
+                <li><b>Web Browsers:</b> Google Chrome, Microsoft Edge, Firefox ใช้สำหรับเปิดเว็บไซต์</li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 สื่อการสอนคอมพิวเตอร์ ม.3 | สร้างสรรค์เพื่อการเรียนรู้</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

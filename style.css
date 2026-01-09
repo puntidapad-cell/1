@@ -1,0 +1,425 @@
+:root {
+    --bg-body: #f0f4f8;
+    --bg-card: #ffffff;
+    --primary: #2563eb;
+    /* Royal Blue */
+    --primary-light: #eff6ff;
+    --secondary: #f59e0b;
+    /* Amber/Orange */
+    --accent: #10b981;
+    /* Emerald Green */
+    --text-main: #1e293b;
+    --text-muted: #64748b;
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    --font-main: 'Kanit', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-main);
+    background-color: var(--bg-body);
+    color: var(--text-main);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+/* --- Header & Nav --- */
+header {
+    background: #ffffff;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: var(--shadow-sm);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text-muted);
+    font-weight: 500;
+    transition: color 0.2s;
+    font-size: 1.05rem;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--primary);
+}
+
+nav a.active {
+    position: relative;
+}
+
+nav a.active::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 3px;
+    bottom: -5px;
+    left: 0;
+    background-color: var(--secondary);
+    border-radius: 2px;
+}
+
+/* --- Hero Section --- */
+#hero {
+    background: linear-gradient(120deg, var(--primary) 0%, #3b82f6 100%);
+    color: white;
+    padding: 6rem 2rem;
+    text-align: center;
+    border-radius: 0 0 50px 50px;
+    box-shadow: var(--shadow-md);
+    margin-bottom: 3rem;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.hero-content p {
+    font-size: 1.25rem;
+    opacity: 0.9;
+    margin-bottom: 2rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.cta-button {
+    display: inline-block;
+    background: var(--secondary);
+    color: white;
+    padding: 12px 32px;
+    border-radius: 30px;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(245, 158, 11, 0.4);
+    transition: transform 0.2s, box-shadow 0.2s;
+    border: none;
+    cursor: pointer;
+    font-size: 1.1rem;
+}
+
+.cta-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(245, 158, 11, 0.5);
+    background: #fbbf24;
+}
+
+/* --- General Structure --- */
+.container {
+    max-width: 1100px;
+    margin: 0 auto 4rem;
+    padding: 0 20px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 2rem;
+    color: var(--text-main);
+    position: relative;
+}
+
+h2::before {
+    content: '';
+    display: block;
+    width: 40px;
+    height: 6px;
+    background: var(--accent);
+    margin: 0 auto 10px;
+    border-radius: 3px;
+}
+
+/* --- Cards (Clean Style) --- */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.card {
+    background: var(--bg-card);
+    border-radius: 16px;
+    padding: 2.5rem 2rem;
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+    transition: all 0.3s ease;
+    border: 1px solid #e2e8f0;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--primary-light);
+}
+
+.card .icon {
+    font-size: 3.5rem;
+    margin-bottom: 1.5rem;
+    background: var(--primary-light);
+    width: 100px;
+    height: 100px;
+    line-height: 100px;
+    border-radius: 50%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+    color: var(--text-main);
+}
+
+.card p {
+    color: var(--text-muted);
+}
+
+/* --- Software Types Page --- */
+.software-types {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    margin-top: 2rem;
+}
+
+.type-box {
+    background: white;
+    width: 100%;
+    max-width: 450px;
+    aspect-ratio: 16/9;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: var(--shadow-md);
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
+.type-box.system {
+    border-bottom: 6px solid var(--primary);
+}
+
+.type-box.app {
+    border-bottom: 6px solid var(--secondary);
+}
+
+.type-box:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.type-box h3 {
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+    z-index: 10;
+}
+
+.type-box.system h3 {
+    color: var(--primary);
+}
+
+.type-box.app h3 {
+    color: #d97706;
+}
+
+.type-box p {
+    color: var(--text-muted);
+    z-index: 10;
+}
+
+/* --- Quiz Section --- */
+#quiz {
+    max-width: 800px;
+    margin: 0 auto 4rem;
+}
+
+#quiz-container {
+    background: white;
+    padding: 3rem;
+    border-radius: 20px;
+    box-shadow: var(--shadow-md);
+}
+
+.question-card {
+    margin-bottom: 2rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.question-card:last-child {
+    border-bottom: none;
+}
+
+.question-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 1.2rem;
+    color: var(--text-main);
+}
+
+.options label {
+    display: block;
+    padding: 12px 16px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+    color: var(--text-main);
+}
+
+.options label:hover {
+    background: var(--primary-light);
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+input[type="radio"] {
+    margin-right: 12px;
+    accent-color: var(--primary);
+}
+
+#result {
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-top: 2rem;
+    padding: 1.5rem;
+    background: white;
+    border-radius: 12px;
+    box-shadow: var(--shadow-sm);
+}
+
+/* --- Modals --- */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(2px);
+    z-index: 2000;
+    display: none;
+    /* Hidden by default */
+}
+
+.modal-overlay.active {
+    display: block;
+}
+
+.modal {
+    background: white;
+    border-radius: 16px;
+    padding: 0;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    border: none;
+    overflow: hidden;
+
+    /* Fixed Positioning */
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    max-width: 600px;
+    max-height: 90vh;
+    /* Prevent overflowing screen */
+    overflow-y: auto;
+    /* Scroll inside if tall */
+    z-index: 2001;
+    display: none;
+    /* Hidden by default */
+}
+
+.modal.active {
+    display: block;
+    animation: popIn 0.3s ease-out;
+}
+
+.modal-header {
+    background: #f8fafc;
+    padding: 1.5rem;
+    border-bottom: 1px solid #e2e8f0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.modal-header h3 {
+    margin: 0;
+    color: var(--text-main);
+    font-size: 1.3rem;
+}
+
+.modal-content {
+    padding: 2rem;
+    color: var(--text-main);
+}
+
+.close-btn {
+    color: var(--text-muted);
+    font-size: 2rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.close-btn:hover {
+    color: var(--text-main);
+}
+
+/* List styling within content/modals */
+ul {
+    list-style-position: inside;
+    margin-top: 10px;
+}
+
+ul li {
+    margin-bottom: 8px;
+}
+
+footer {
+    text-align: center;
+    padding: 3rem;
+    background: white;
+    color: var(--text-muted);
+    border-top: 1px solid #e2e8f0;
+    margin-top: auto;
+}

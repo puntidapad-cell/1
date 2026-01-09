@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>โลกของโปรแกรมคอมพิวเตอร์ (M.3)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">💻 Computer Ed.</div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">บทนำ</a></li>
+                <li><a href="types.html">ประเภทซอฟต์แวร์</a></li>
+                <li><a href="quiz.html">ทดสอบความรู้</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <div class="hero-content">
+            <h1>เรียนรู้เรื่อง "โปรแกรมคอมพิวเตอร์"</h1>
+            <p>เปิดโลกซอฟต์แวร์ สำหรับน้องๆ ม.3 เข้าใจง่าย สนุก และได้ความรู้</p>
+            <a href="#intro" class="cta-button">เริ่มเรียนรู้เลย!</a>
+        </div>
+    </section>
+
+    <section id="intro" class="container">
+        <h2>โปรแกรมคอมพิวเตอร์ คืออะไร?</h2>
+        <div class="card-grid">
+            <!-- Added 'onclick' to trigger modals -->
+            <div class="card interactive" onclick="openModal('modal-instruction')">
+                <div class="icon">📜</div>
+                <h3>ชุดคำสั่ง</h3>
+                <p>คลิกเพื่อดูรายละเอียด</p>
+            </div>
+            <div class="card interactive" onclick="openModal('modal-language')">
+                <div class="icon">🤖</div>
+                <h3>ภาษา</h3>
+                <p>คลิกเพื่อดูรายละเอียด</p>
+            </div>
+            <div class="card interactive" onclick="openModal('modal-operation')">
+                <div class="icon">⚡</div>
+                <h3>การทำงาน</h3>
+                <p>คลิกเพื่อดูรายละเอียด</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modals for Intro -->
+    <div id="modal-overlay" class="modal-overlay" onclick="closeModal()"></div>
+
+    <div id="modal-instruction" class="modal">
+        <div class="modal-header">
+            <h3>📜 ชุดคำสั่ง (Instruction Set)</h3>
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+        </div>
+        <div class="modal-content">
+            <p><b>ชุดคำสั่งคอมพิวเตอร์</b> หรือที่เราเรียกว่า <b>"โปรแกรม" (Program)</b>
+                คือหัวใจสำคัญที่ทำให้คอมพิวเตอร์ทำงานได้:</p>
+            <hr style="border: 0; border-top: 1px solid #333; margin: 10px 0;">
+            <ul>
+                <li><b>Algorithm (อัลกอริทึม):</b> ก่อนเขียนโปรแกรม ต้องมีการวางแผนลำดับขั้นตอนอย่างชัดเจน (1, 2, 3...)
+                    เพื่อแก้ปัญหาอย่างใดอย่างหนึ่ง</li>
+                <li><b>Source Code (ซอร์สโค้ด):</b> คือชุดคำสั่งที่มนุษย์เขียนขึ้นด้วยภาษาโปรแกรม (เช่น
+                    `print("Hello")`)</li>
+                <li><b>Machine Code (ภาษาเครื่อง):</b> คอมพิวเตอร์ไม่เข้าใจภาษาเรา
+                    จึงต้องมีกระบวนการแปลงซอร์สโค้ดให้เป็นเลขฐานสอง (0 และ 1) เพื่อให้ CPU ประมวลผลได้</li>
+                <li><b>Logic (ตรรกะ):</b> ความถูกต้องของเงื่อนไข (เช่น ถ้าคะแนน > 50 ให้สอบผ่าน) คือสิ่งที่ควบคุมความ
+                    "ฉลาด" ของโปรแกรม</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="modal-language" class="modal">
+        <div class="modal-header">
+            <h3>🤖 ภาษา (Programming Language)</h3>
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+        </div>
+        <div class="modal-content">
+            <p>ภาษาที่ใช้สื่อสารกับคอมพิวเตอร์ แบ่งออกเป็นระดับต่างๆ ตามความใกล้เคียงกับมนุษย์:</p>
+            <hr style="border: 0; border-top: 1px solid #333; margin: 10px 0;">
+            <ul>
+                <li><b>ภาษาระดับต่ำ (Low-level Language):</b>
+                    <br> - <i>Machine Language:</i> เลข 010110 ที่สั่งฮาร์ดแวร์โดยตรง ยากต่อการเขียน
+                    <br> - <i>Assembly:</i> ใช้รหัสย่อ (เช่น MOV, ADD) ทำงานเร็วมากแต่เขียนยาก
+                </li>
+                <li><b>ภาษาระดับสูง (High-level Language):</b>
+                    <br> - ใกล้เคียงภาษาอังกฤษ เขียนง่าย ดูแลรักษาง่าย
+                    <br> - <b>Python:</b> นิยมมากในงาน AI และ Data Science
+                    <br> - <b>JavaScript:</b> หัวใจสำคัญของการสร้างเว็บไซต์
+                    <br> - <b>C/C++:</b> ใช้สร้างเกมและระบบปฏิบัติการที่ต้องการความเร็วสูง
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="modal-operation" class="modal">
+        <div class="modal-header">
+            <h3>⚡ การทำงาน (Operation)</h3>
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+        </div>
+        <div class="modal-content">
+            <p>หลักการทำงานพื้นฐานของคอมพิวเตอร์ (IPO Cycle) ประกอบด้วย 3(4) ขั้นตอนหลัก:</p>
+            <hr style="border: 0; border-top: 1px solid #333; margin: 10px 0;">
+            <ul>
+                <li><b>1. Input (รับข้อมูล):</b> รับคำสั่งผ่านอุปกรณ์ต่างๆ เช่น Keyboard, Mouse, Microphone, Touchscreen
+                    หรือ Sensors</li>
+                <li><b>2. Process (ประมวลผล):</b> สมองของคอมพิวเตอร์ (CPU) จะนำข้อมูลมาคำนวณ เปรียบเทียบ
+                    และตัดสินใจตามชุดคำสั่งที่เขียนไว้ โดยทำงานร่วมกับ RAM (หน่วยความจำชั่วคราว)</li>
+                <li><b>3. Output (แสดงผล):</b> ส่งผลลัพธ์ออกมาในรูปแบบที่มนุษย์เข้าใจ เช่น ภาพ (Monitor), เสียง
+                    (Speaker), เอกสาร (Printer) หรือการสั่น (Haptics)</li>
+                <li><b>4. Storage (จัดเก็บข้อมูล):</b> บันทึกผลลัพธ์ลงใน SSD/HDD เพื่อนำกลับมาใช้ใหม่ในอนาคต</li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 สื่อการสอนคอมพิวเตอร์ ม.3 | สร้างสรรค์เพื่อการเรียนรู้</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ทดสอบความรู้ - คอมพิวเตอร์ ม.3</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">💻 Computer Ed.</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">บทนำ</a></li>
+                <li><a href="types.html">ประเภทซอฟต์แวร์</a></li>
+                <li><a href="quiz.html" class="active">ทดสอบความรู้</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="quiz" class="container">
+        <h2>🧩 ทดสอบความรู้ (Mini Quiz)</h2>
+        <div id="quiz-container">
+            <!-- Questions will be injected here by JS -->
+        </div>
+        <button id="submit-quiz" class="cta-button">ส่งคำตอบ</button>
+        <div id="result"></div>
+
+        <div style="text-align: center; margin-top: 3rem;">
+            <a href="index.html" class="cta-button" style="background-color: var(--text-muted); box-shadow: none;">⬅️
+                กลับหน้าแรก</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 สื่อการสอนคอมพิวเตอร์ ม.3 | สร้างสรรค์เพื่อการเรียนรู้</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
